@@ -1,0 +1,5 @@
+{
+  "name": "Bank Statement OCR Tool",
+  "description": "Upload bank statements to automatically extract transaction data into a table and export to CSV using AI.",
+  "requestFramePermissions": []
+}
